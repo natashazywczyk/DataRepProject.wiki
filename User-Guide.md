@@ -1,0 +1,2 @@
+# Welcome to the User Guide for my Bucket List App!
+For my Data Representation and Querying module, I've made a bucket list application. The user can use the app to log wishes to their own bucket list, edit or delete said wishes.
